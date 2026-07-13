@@ -1,0 +1,58 @@
+{
+  "rows": 2000,
+  "train_rows": 1600,
+  "test_rows": 400,
+  "accuracy": 0.775,
+  "roc_auc": 0.7431,
+  "confusion_matrix": [
+    [
+      268,
+      59
+    ],
+    [
+      31,
+      42
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.8963210702341137,
+      "recall": 0.8195718654434251,
+      "f1-score": 0.8562300319488818,
+      "support": 327.0
+    },
+    "1": {
+      "precision": 0.4158415841584158,
+      "recall": 0.5753424657534246,
+      "f1-score": 0.4827586206896552,
+      "support": 73.0
+    },
+    "accuracy": 0.775,
+    "macro avg": {
+      "precision": 0.6560813271962648,
+      "recall": 0.6974571655984249,
+      "f1-score": 0.6694943263192685,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.8086335640252987,
+      "recall": 0.775,
+      "f1-score": 0.788071499394073,
+      "support": 400.0
+    }
+  },
+  "feature_columns": [
+    "tenure",
+    "monthly_charges",
+    "total_charges",
+    "senior_citizen",
+    "partner",
+    "dependents",
+    "contract_type",
+    "internet_service",
+    "payment_method",
+    "online_security",
+    "tech_support"
+  ],
+  "target_column": "churn"
+}
